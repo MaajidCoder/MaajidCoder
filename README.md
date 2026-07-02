@@ -202,23 +202,7 @@ Property Management System with
 
 ---
 
-# 📊 GitHub Stats
 
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight"/>
-
-<br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight"/>
-
-<br>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
 # 💻 LeetCode Stats
 
 [![LeetCode Stats](https://leetcard.jacoblin.cool/maajid_hassan?theme=light&font=Barlow%20Semi%20Condensed&ext=contest)](https://leetcode.com/u/maajid_hassan/)
